@@ -17,6 +17,8 @@ analysis and configurations.
 
 <br/>
 
+[![Downloads](https://img.shields.io/github/downloads/Francisco-Rosa/Solar/total?label=downloads&color=F7BE00)](https://github.com/Francisco-Rosa/Solar/)
+
 ## Features
 
 ### Sun Path
@@ -38,7 +40,7 @@ Generate sky dome diagrams for your models.
 
 ### Sun Analysis
 
-Generate sun irradiation analysis diagrams for your models.
+Get sun irradiation analysis diagrams for your projets.
 
 <img width = '360' src = './Resources/Media/Preview/SunAnalysis.webp' />
 
